@@ -3,6 +3,8 @@
 Updates für das Display von zwei selbst gebauten Schreibtischfiguren. Das Display zeigt, wie viel vom
 Claude-Kontingent verbraucht ist, dazu Codex, OpenRouter und die laufenden Sitzungen.
 
+**Bilder und Beschreibung:** [pkebekus.de/projekte/claude-figur](https://pkebekus.de/projekte/claude-figur)
+
 Hier liegen nur fertige Programmpakete, unter **Releases**. Noch gibt es keins, das erste kommt nach dem
 Test auf einem echten Display.
 
